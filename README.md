@@ -1,7 +1,3 @@
-Desculpe pela confusão! Para adicionar a música diretamente ao entrar na página sem precisar digitar a senha, basta incluir o código do YouTube fora da lógica da senha, de forma que o vídeo comece a tocar automaticamente assim que a página for carregada.
-
-Aqui está o código atualizado com o vídeo incorporado diretamente na página:
-
 <!DOCTYPE html> 
 <html lang="pt"> 
 <head> 
